@@ -1,0 +1,1613 @@
+[
+  {
+    "word": "Tiga",
+    "segment": "hook",
+    "start": 0.0,
+    "end": 0.193,
+    "punch": true,
+    "syllables": [
+      "ti",
+      "ga"
+    ]
+  },
+  {
+    "word": "detik",
+    "segment": "hook",
+    "start": 0.193,
+    "end": 0.7,
+    "punch": true,
+    "syllables": [
+      "de",
+      "tik"
+    ]
+  },
+  {
+    "word": "Hanya",
+    "segment": "hook",
+    "start": 0.7,
+    "end": 0.893,
+    "punch": false,
+    "syllables": [
+      "ha",
+      "nya"
+    ]
+  },
+  {
+    "word": "tiga",
+    "segment": "hook",
+    "start": 0.893,
+    "end": 1.087,
+    "punch": true,
+    "syllables": [
+      "ti",
+      "ga"
+    ]
+  },
+  {
+    "word": "detik",
+    "segment": "hook",
+    "start": 1.087,
+    "end": 1.28,
+    "punch": true,
+    "syllables": [
+      "de",
+      "tik"
+    ]
+  },
+  {
+    "word": "yang",
+    "segment": "hook",
+    "start": 1.28,
+    "end": 1.377,
+    "punch": false,
+    "syllables": [
+      "yang"
+    ]
+  },
+  {
+    "word": "memisahkan",
+    "segment": "hook",
+    "start": 1.377,
+    "end": 1.764,
+    "punch": false,
+    "syllables": [
+      "me",
+      "mi",
+      "sah",
+      "kan"
+    ]
+  },
+  {
+    "word": "pagi",
+    "segment": "hook",
+    "start": 1.764,
+    "end": 1.957,
+    "punch": false,
+    "syllables": [
+      "pa",
+      "gi"
+    ]
+  },
+  {
+    "word": "yang",
+    "segment": "hook",
+    "start": 1.957,
+    "end": 2.054,
+    "punch": false,
+    "syllables": [
+      "yang"
+    ]
+  },
+  {
+    "word": "berantakan",
+    "segment": "hook",
+    "start": 2.054,
+    "end": 2.44,
+    "punch": true,
+    "syllables": [
+      "be",
+      "ran",
+      "ta",
+      "kan"
+    ]
+  },
+  {
+    "word": "dengan",
+    "segment": "hook",
+    "start": 2.44,
+    "end": 2.634,
+    "punch": false,
+    "syllables": [
+      "de",
+      "ngan"
+    ]
+  },
+  {
+    "word": "pagi",
+    "segment": "hook",
+    "start": 2.634,
+    "end": 2.827,
+    "punch": false,
+    "syllables": [
+      "pa",
+      "gi"
+    ]
+  },
+  {
+    "word": "yang",
+    "segment": "hook",
+    "start": 2.827,
+    "end": 2.924,
+    "punch": false,
+    "syllables": [
+      "yang"
+    ]
+  },
+  {
+    "word": "tenang",
+    "segment": "hook",
+    "start": 2.924,
+    "end": 3.43,
+    "punch": true,
+    "syllables": [
+      "te",
+      "nang"
+    ]
+  },
+  {
+    "word": "Alarm",
+    "segment": "setting",
+    "start": 3.43,
+    "end": 3.624,
+    "punch": true,
+    "syllables": [
+      "a",
+      "larm"
+    ]
+  },
+  {
+    "word": "berbunyi",
+    "segment": "setting",
+    "start": 3.624,
+    "end": 4.227,
+    "punch": false,
+    "syllables": [
+      "ber",
+      "bu",
+      "nyi"
+    ]
+  },
+  {
+    "word": "Tangan",
+    "segment": "setting",
+    "start": 4.227,
+    "end": 4.421,
+    "punch": false,
+    "syllables": [
+      "ta",
+      "ngan"
+    ]
+  },
+  {
+    "word": "Raka",
+    "segment": "setting",
+    "start": 4.421,
+    "end": 4.614,
+    "punch": false,
+    "syllables": [
+      "ra",
+      "ka"
+    ]
+  },
+  {
+    "word": "bergerak",
+    "segment": "setting",
+    "start": 4.614,
+    "end": 4.904,
+    "punch": true,
+    "syllables": [
+      "ber",
+      "ge",
+      "rak"
+    ]
+  },
+  {
+    "word": "sendiri",
+    "segment": "setting",
+    "start": 4.904,
+    "end": 5.301,
+    "punch": false,
+    "syllables": [
+      "sen",
+      "di",
+      "ri"
+    ]
+  },
+  {
+    "word": "mematikan",
+    "segment": "setting",
+    "start": 5.301,
+    "end": 5.688,
+    "punch": false,
+    "syllables": [
+      "me",
+      "ma",
+      "ti",
+      "kan"
+    ]
+  },
+  {
+    "word": "suara",
+    "segment": "setting",
+    "start": 5.688,
+    "end": 5.978,
+    "punch": false,
+    "syllables": [
+      "su",
+      "a",
+      "ra"
+    ]
+  },
+  {
+    "word": "itu",
+    "segment": "setting",
+    "start": 5.978,
+    "end": 6.172,
+    "punch": false,
+    "syllables": [
+      "i",
+      "tu"
+    ]
+  },
+  {
+    "word": "sebelum",
+    "segment": "setting",
+    "start": 6.172,
+    "end": 6.462,
+    "punch": false,
+    "syllables": [
+      "se",
+      "be",
+      "lum"
+    ]
+  },
+  {
+    "word": "matanya",
+    "segment": "setting",
+    "start": 6.462,
+    "end": 6.752,
+    "punch": false,
+    "syllables": [
+      "ma",
+      "ta",
+      "nya"
+    ]
+  },
+  {
+    "word": "terbuka",
+    "segment": "setting",
+    "start": 6.752,
+    "end": 7.355,
+    "punch": false,
+    "syllables": [
+      "ter",
+      "bu",
+      "ka"
+    ]
+  },
+  {
+    "word": "Lalu",
+    "segment": "setting",
+    "start": 7.355,
+    "end": 7.548,
+    "punch": false,
+    "syllables": [
+      "la",
+      "lu"
+    ]
+  },
+  {
+    "word": "ia",
+    "segment": "setting",
+    "start": 7.548,
+    "end": 7.742,
+    "punch": false,
+    "syllables": [
+      "i",
+      "a"
+    ]
+  },
+  {
+    "word": "duduk",
+    "segment": "setting",
+    "start": 7.742,
+    "end": 8.043,
+    "punch": true,
+    "syllables": [
+      "du",
+      "duk"
+    ]
+  },
+  {
+    "word": "bukan",
+    "segment": "setting",
+    "start": 8.043,
+    "end": 8.236,
+    "punch": false,
+    "syllables": [
+      "bu",
+      "kan"
+    ]
+  },
+  {
+    "word": "karena",
+    "segment": "setting",
+    "start": 8.236,
+    "end": 8.526,
+    "punch": false,
+    "syllables": [
+      "ka",
+      "re",
+      "na"
+    ]
+  },
+  {
+    "word": "semangat",
+    "segment": "setting",
+    "start": 8.526,
+    "end": 8.924,
+    "punch": false,
+    "syllables": [
+      "se",
+      "ma",
+      "ngat"
+    ]
+  },
+  {
+    "word": "tapi",
+    "segment": "setting",
+    "start": 8.924,
+    "end": 9.117,
+    "punch": false,
+    "syllables": [
+      "ta",
+      "pi"
+    ]
+  },
+  {
+    "word": "karena",
+    "segment": "setting",
+    "start": 9.117,
+    "end": 9.407,
+    "punch": false,
+    "syllables": [
+      "ka",
+      "re",
+      "na"
+    ]
+  },
+  {
+    "word": "janji",
+    "segment": "setting",
+    "start": 9.407,
+    "end": 9.6,
+    "punch": true,
+    "syllables": [
+      "jan",
+      "ji"
+    ]
+  },
+  {
+    "word": "semalam",
+    "segment": "setting",
+    "start": 9.6,
+    "end": 10.204,
+    "punch": false,
+    "syllables": [
+      "se",
+      "ma",
+      "lam"
+    ]
+  },
+  {
+    "word": "Janji",
+    "segment": "setting",
+    "start": 10.204,
+    "end": 10.397,
+    "punch": true,
+    "syllables": [
+      "jan",
+      "ji"
+    ]
+  },
+  {
+    "word": "yang",
+    "segment": "setting",
+    "start": 10.397,
+    "end": 10.494,
+    "punch": false,
+    "syllables": [
+      "yang"
+    ]
+  },
+  {
+    "word": "ia",
+    "segment": "setting",
+    "start": 10.494,
+    "end": 10.687,
+    "punch": false,
+    "syllables": [
+      "i",
+      "a"
+    ]
+  },
+  {
+    "word": "tulis",
+    "segment": "setting",
+    "start": 10.687,
+    "end": 10.88,
+    "punch": false,
+    "syllables": [
+      "tu",
+      "lis"
+    ]
+  },
+  {
+    "word": "di",
+    "segment": "setting",
+    "start": 10.88,
+    "end": 10.977,
+    "punch": false,
+    "syllables": [
+      "di"
+    ]
+  },
+  {
+    "word": "kertas",
+    "segment": "setting",
+    "start": 10.977,
+    "end": 11.17,
+    "punch": false,
+    "syllables": [
+      "ker",
+      "tas"
+    ]
+  },
+  {
+    "word": "kecil",
+    "segment": "setting",
+    "start": 11.17,
+    "end": 11.364,
+    "punch": false,
+    "syllables": [
+      "ke",
+      "cil"
+    ]
+  },
+  {
+    "word": "di",
+    "segment": "setting",
+    "start": 11.364,
+    "end": 11.461,
+    "punch": false,
+    "syllables": [
+      "di"
+    ]
+  },
+  {
+    "word": "samping",
+    "segment": "setting",
+    "start": 11.461,
+    "end": 11.654,
+    "punch": false,
+    "syllables": [
+      "sam",
+      "ping"
+    ]
+  },
+  {
+    "word": "tempat",
+    "segment": "setting",
+    "start": 11.654,
+    "end": 11.847,
+    "punch": false,
+    "syllables": [
+      "tem",
+      "pat"
+    ]
+  },
+  {
+    "word": "tidur",
+    "segment": "setting",
+    "start": 11.847,
+    "end": 12.354,
+    "punch": false,
+    "syllables": [
+      "ti",
+      "dur"
+    ]
+  },
+  {
+    "word": "Begitu",
+    "segment": "action",
+    "start": 12.354,
+    "end": 12.644,
+    "punch": false,
+    "syllables": [
+      "be",
+      "gi",
+      "tu"
+    ]
+  },
+  {
+    "word": "alarm",
+    "segment": "action",
+    "start": 12.644,
+    "end": 12.837,
+    "punch": true,
+    "syllables": [
+      "a",
+      "larm"
+    ]
+  },
+  {
+    "word": "berbunyi",
+    "segment": "action",
+    "start": 12.837,
+    "end": 13.235,
+    "punch": false,
+    "syllables": [
+      "ber",
+      "bu",
+      "nyi"
+    ]
+  },
+  {
+    "word": "kaki",
+    "segment": "action",
+    "start": 13.235,
+    "end": 13.428,
+    "punch": false,
+    "syllables": [
+      "ka",
+      "ki"
+    ]
+  },
+  {
+    "word": "menyentuh",
+    "segment": "action",
+    "start": 13.428,
+    "end": 13.718,
+    "punch": false,
+    "syllables": [
+      "me",
+      "nyen",
+      "tuh"
+    ]
+  },
+  {
+    "word": "lantai",
+    "segment": "action",
+    "start": 13.718,
+    "end": 14.225,
+    "punch": false,
+    "syllables": [
+      "lan",
+      "tai"
+    ]
+  },
+  {
+    "word": "Satu",
+    "segment": "action",
+    "start": 14.225,
+    "end": 14.732,
+    "punch": true,
+    "syllables": [
+      "sa",
+      "tu"
+    ]
+  },
+  {
+    "word": "Dua",
+    "segment": "action",
+    "start": 14.732,
+    "end": 15.238,
+    "punch": true,
+    "syllables": [
+      "du",
+      "a"
+    ]
+  },
+  {
+    "word": "Tiga",
+    "segment": "action",
+    "start": 15.238,
+    "end": 15.745,
+    "punch": true,
+    "syllables": [
+      "ti",
+      "ga"
+    ]
+  },
+  {
+    "word": "Dingin",
+    "segment": "action",
+    "start": 15.745,
+    "end": 15.938,
+    "punch": true,
+    "syllables": [
+      "di",
+      "ngin"
+    ]
+  },
+  {
+    "word": "lantai",
+    "segment": "action",
+    "start": 15.938,
+    "end": 16.132,
+    "punch": false,
+    "syllables": [
+      "lan",
+      "tai"
+    ]
+  },
+  {
+    "word": "membangunkan",
+    "segment": "action",
+    "start": 16.132,
+    "end": 16.519,
+    "punch": false,
+    "syllables": [
+      "mem",
+      "ba",
+      "ngun",
+      "kan"
+    ]
+  },
+  {
+    "word": "lebih",
+    "segment": "action",
+    "start": 16.519,
+    "end": 16.712,
+    "punch": false,
+    "syllables": [
+      "le",
+      "bih"
+    ]
+  },
+  {
+    "word": "cepat",
+    "segment": "action",
+    "start": 16.712,
+    "end": 16.905,
+    "punch": false,
+    "syllables": [
+      "ce",
+      "pat"
+    ]
+  },
+  {
+    "word": "daripada",
+    "segment": "action",
+    "start": 16.905,
+    "end": 17.292,
+    "punch": false,
+    "syllables": [
+      "da",
+      "ri",
+      "pa",
+      "da"
+    ]
+  },
+  {
+    "word": "kopi",
+    "segment": "action",
+    "start": 17.292,
+    "end": 17.799,
+    "punch": false,
+    "syllables": [
+      "ko",
+      "pi"
+    ]
+  },
+  {
+    "word": "Raka",
+    "segment": "action",
+    "start": 17.799,
+    "end": 17.992,
+    "punch": false,
+    "syllables": [
+      "ra",
+      "ka"
+    ]
+  },
+  {
+    "word": "berdiri",
+    "segment": "action",
+    "start": 17.992,
+    "end": 18.39,
+    "punch": true,
+    "syllables": [
+      "ber",
+      "di",
+      "ri"
+    ]
+  },
+  {
+    "word": "membuka",
+    "segment": "action",
+    "start": 18.39,
+    "end": 18.68,
+    "punch": false,
+    "syllables": [
+      "mem",
+      "bu",
+      "ka"
+    ]
+  },
+  {
+    "word": "jendela",
+    "segment": "action",
+    "start": 18.68,
+    "end": 19.077,
+    "punch": false,
+    "syllables": [
+      "jen",
+      "de",
+      "la"
+    ]
+  },
+  {
+    "word": "dan",
+    "segment": "action",
+    "start": 19.077,
+    "end": 19.174,
+    "punch": false,
+    "syllables": [
+      "dan"
+    ]
+  },
+  {
+    "word": "cahaya",
+    "segment": "action",
+    "start": 19.174,
+    "end": 19.464,
+    "punch": false,
+    "syllables": [
+      "ca",
+      "ha",
+      "ya"
+    ]
+  },
+  {
+    "word": "pagi",
+    "segment": "action",
+    "start": 19.464,
+    "end": 19.657,
+    "punch": false,
+    "syllables": [
+      "pa",
+      "gi"
+    ]
+  },
+  {
+    "word": "masuk",
+    "segment": "action",
+    "start": 19.657,
+    "end": 19.85,
+    "punch": false,
+    "syllables": [
+      "ma",
+      "suk"
+    ]
+  },
+  {
+    "word": "tanpa",
+    "segment": "action",
+    "start": 19.85,
+    "end": 20.044,
+    "punch": false,
+    "syllables": [
+      "tan",
+      "pa"
+    ]
+  },
+  {
+    "word": "permisi",
+    "segment": "action",
+    "start": 20.044,
+    "end": 20.647,
+    "punch": false,
+    "syllables": [
+      "per",
+      "mi",
+      "si"
+    ]
+  },
+  {
+    "word": "Ia",
+    "segment": "action",
+    "start": 20.647,
+    "end": 20.841,
+    "punch": false,
+    "syllables": [
+      "i",
+      "a"
+    ]
+  },
+  {
+    "word": "menarik",
+    "segment": "action",
+    "start": 20.841,
+    "end": 21.131,
+    "punch": false,
+    "syllables": [
+      "me",
+      "na",
+      "rik"
+    ]
+  },
+  {
+    "word": "napas",
+    "segment": "action",
+    "start": 21.131,
+    "end": 21.324,
+    "punch": false,
+    "syllables": [
+      "na",
+      "pas"
+    ]
+  },
+  {
+    "word": "dalam",
+    "segment": "action",
+    "start": 21.324,
+    "end": 21.625,
+    "punch": false,
+    "syllables": [
+      "da",
+      "lam"
+    ]
+  },
+  {
+    "word": "lalu",
+    "segment": "action",
+    "start": 21.625,
+    "end": 21.818,
+    "punch": false,
+    "syllables": [
+      "la",
+      "lu"
+    ]
+  },
+  {
+    "word": "tersenyum",
+    "segment": "action",
+    "start": 21.818,
+    "end": 22.108,
+    "punch": false,
+    "syllables": [
+      "ter",
+      "se",
+      "nyum"
+    ]
+  },
+  {
+    "word": "kecil",
+    "segment": "action",
+    "start": 22.108,
+    "end": 22.615,
+    "punch": false,
+    "syllables": [
+      "ke",
+      "cil"
+    ]
+  },
+  {
+    "word": "Tiga",
+    "segment": "snap",
+    "start": 22.615,
+    "end": 22.808,
+    "punch": true,
+    "syllables": [
+      "ti",
+      "ga"
+    ]
+  },
+  {
+    "word": "detik",
+    "segment": "snap",
+    "start": 22.808,
+    "end": 23.002,
+    "punch": true,
+    "syllables": [
+      "de",
+      "tik"
+    ]
+  },
+  {
+    "word": "itu",
+    "segment": "snap",
+    "start": 23.002,
+    "end": 23.195,
+    "punch": false,
+    "syllables": [
+      "i",
+      "tu"
+    ]
+  },
+  {
+    "word": "terasa",
+    "segment": "snap",
+    "start": 23.195,
+    "end": 23.485,
+    "punch": false,
+    "syllables": [
+      "te",
+      "ra",
+      "sa"
+    ]
+  },
+  {
+    "word": "panjang",
+    "segment": "snap",
+    "start": 23.485,
+    "end": 23.992,
+    "punch": true,
+    "syllables": [
+      "pan",
+      "jang"
+    ]
+  },
+  {
+    "word": "Tapi",
+    "segment": "snap",
+    "start": 23.992,
+    "end": 24.185,
+    "punch": false,
+    "syllables": [
+      "ta",
+      "pi"
+    ]
+  },
+  {
+    "word": "begitu",
+    "segment": "snap",
+    "start": 24.185,
+    "end": 24.475,
+    "punch": false,
+    "syllables": [
+      "be",
+      "gi",
+      "tu"
+    ]
+  },
+  {
+    "word": "ia",
+    "segment": "snap",
+    "start": 24.475,
+    "end": 24.669,
+    "punch": false,
+    "syllables": [
+      "i",
+      "a"
+    ]
+  },
+  {
+    "word": "berdiri",
+    "segment": "snap",
+    "start": 24.669,
+    "end": 25.066,
+    "punch": true,
+    "syllables": [
+      "ber",
+      "di",
+      "ri"
+    ]
+  },
+  {
+    "word": "pagi",
+    "segment": "snap",
+    "start": 25.066,
+    "end": 25.259,
+    "punch": false,
+    "syllables": [
+      "pa",
+      "gi"
+    ]
+  },
+  {
+    "word": "langsung",
+    "segment": "snap",
+    "start": 25.259,
+    "end": 25.453,
+    "punch": false,
+    "syllables": [
+      "lang",
+      "sung"
+    ]
+  },
+  {
+    "word": "berubah",
+    "segment": "snap",
+    "start": 25.453,
+    "end": 26.056,
+    "punch": true,
+    "syllables": [
+      "be",
+      "ru",
+      "bah"
+    ]
+  },
+  {
+    "word": "Tidak",
+    "segment": "snap",
+    "start": 26.056,
+    "end": 26.249,
+    "punch": false,
+    "syllables": [
+      "ti",
+      "dak"
+    ]
+  },
+  {
+    "word": "ada",
+    "segment": "snap",
+    "start": 26.249,
+    "end": 26.443,
+    "punch": false,
+    "syllables": [
+      "a",
+      "da"
+    ]
+  },
+  {
+    "word": "lagi",
+    "segment": "snap",
+    "start": 26.443,
+    "end": 26.636,
+    "punch": false,
+    "syllables": [
+      "la",
+      "gi"
+    ]
+  },
+  {
+    "word": "rasa",
+    "segment": "snap",
+    "start": 26.636,
+    "end": 26.83,
+    "punch": false,
+    "syllables": [
+      "ra",
+      "sa"
+    ]
+  },
+  {
+    "word": "berat",
+    "segment": "snap",
+    "start": 26.83,
+    "end": 27.336,
+    "punch": true,
+    "syllables": [
+      "be",
+      "rat"
+    ]
+  },
+  {
+    "word": "Ternyata",
+    "segment": "explanation",
+    "start": 27.336,
+    "end": 27.626,
+    "punch": false,
+    "syllables": [
+      "ter",
+      "nya",
+      "ta"
+    ]
+  },
+  {
+    "word": "rahasia",
+    "segment": "explanation",
+    "start": 27.626,
+    "end": 28.013,
+    "punch": false,
+    "syllables": [
+      "ra",
+      "ha",
+      "si",
+      "a"
+    ]
+  },
+  {
+    "word": "pagi",
+    "segment": "explanation",
+    "start": 28.013,
+    "end": 28.206,
+    "punch": false,
+    "syllables": [
+      "pa",
+      "gi"
+    ]
+  },
+  {
+    "word": "yang",
+    "segment": "explanation",
+    "start": 28.206,
+    "end": 28.303,
+    "punch": false,
+    "syllables": [
+      "yang"
+    ]
+  },
+  {
+    "word": "tenang",
+    "segment": "explanation",
+    "start": 28.303,
+    "end": 28.496,
+    "punch": true,
+    "syllables": [
+      "te",
+      "nang"
+    ]
+  },
+  {
+    "word": "bukan",
+    "segment": "explanation",
+    "start": 28.496,
+    "end": 28.69,
+    "punch": false,
+    "syllables": [
+      "bu",
+      "kan"
+    ]
+  },
+  {
+    "word": "bangun",
+    "segment": "explanation",
+    "start": 28.69,
+    "end": 28.883,
+    "punch": true,
+    "syllables": [
+      "ba",
+      "ngun"
+    ]
+  },
+  {
+    "word": "lebih",
+    "segment": "explanation",
+    "start": 28.883,
+    "end": 29.077,
+    "punch": false,
+    "syllables": [
+      "le",
+      "bih"
+    ]
+  },
+  {
+    "word": "pagi",
+    "segment": "explanation",
+    "start": 29.077,
+    "end": 29.583,
+    "punch": false,
+    "syllables": [
+      "pa",
+      "gi"
+    ]
+  },
+  {
+    "word": "Tapi",
+    "segment": "explanation",
+    "start": 29.583,
+    "end": 29.777,
+    "punch": false,
+    "syllables": [
+      "ta",
+      "pi"
+    ]
+  },
+  {
+    "word": "bangun",
+    "segment": "explanation",
+    "start": 29.777,
+    "end": 29.97,
+    "punch": true,
+    "syllables": [
+      "ba",
+      "ngun"
+    ]
+  },
+  {
+    "word": "tanpa",
+    "segment": "explanation",
+    "start": 29.97,
+    "end": 30.163,
+    "punch": false,
+    "syllables": [
+      "tan",
+      "pa"
+    ]
+  },
+  {
+    "word": "menawar",
+    "segment": "explanation",
+    "start": 30.163,
+    "end": 30.767,
+    "punch": true,
+    "syllables": [
+      "me",
+      "na",
+      "war"
+    ]
+  },
+  {
+    "word": "Otak",
+    "segment": "explanation",
+    "start": 30.767,
+    "end": 30.96,
+    "punch": false,
+    "syllables": [
+      "o",
+      "tak"
+    ]
+  },
+  {
+    "word": "tidak",
+    "segment": "explanation",
+    "start": 30.96,
+    "end": 31.153,
+    "punch": false,
+    "syllables": [
+      "ti",
+      "dak"
+    ]
+  },
+  {
+    "word": "sempat",
+    "segment": "explanation",
+    "start": 31.153,
+    "end": 31.347,
+    "punch": false,
+    "syllables": [
+      "sem",
+      "pat"
+    ]
+  },
+  {
+    "word": "berdebat",
+    "segment": "explanation",
+    "start": 31.347,
+    "end": 31.637,
+    "punch": false,
+    "syllables": [
+      "ber",
+      "de",
+      "bat"
+    ]
+  },
+  {
+    "word": "kalau",
+    "segment": "explanation",
+    "start": 31.637,
+    "end": 31.83,
+    "punch": false,
+    "syllables": [
+      "ka",
+      "lau"
+    ]
+  },
+  {
+    "word": "tubuh",
+    "segment": "explanation",
+    "start": 31.83,
+    "end": 32.024,
+    "punch": false,
+    "syllables": [
+      "tu",
+      "buh"
+    ]
+  },
+  {
+    "word": "sudah",
+    "segment": "explanation",
+    "start": 32.024,
+    "end": 32.217,
+    "punch": false,
+    "syllables": [
+      "su",
+      "dah"
+    ]
+  },
+  {
+    "word": "bergerak",
+    "segment": "explanation",
+    "start": 32.217,
+    "end": 32.82,
+    "punch": true,
+    "syllables": [
+      "ber",
+      "ge",
+      "rak"
+    ]
+  },
+  {
+    "word": "Gerakan",
+    "segment": "explanation",
+    "start": 32.82,
+    "end": 33.11,
+    "punch": false,
+    "syllables": [
+      "ge",
+      "ra",
+      "kan"
+    ]
+  },
+  {
+    "word": "kecil",
+    "segment": "explanation",
+    "start": 33.11,
+    "end": 33.304,
+    "punch": false,
+    "syllables": [
+      "ke",
+      "cil"
+    ]
+  },
+  {
+    "word": "mengalahkan",
+    "segment": "explanation",
+    "start": 33.304,
+    "end": 33.691,
+    "punch": false,
+    "syllables": [
+      "me",
+      "nga",
+      "lah",
+      "kan"
+    ]
+  },
+  {
+    "word": "rencana",
+    "segment": "explanation",
+    "start": 33.691,
+    "end": 33.981,
+    "punch": false,
+    "syllables": [
+      "ren",
+      "ca",
+      "na"
+    ]
+  },
+  {
+    "word": "besar",
+    "segment": "explanation",
+    "start": 33.981,
+    "end": 34.487,
+    "punch": false,
+    "syllables": [
+      "be",
+      "sar"
+    ]
+  },
+  {
+    "word": "Tiga",
+    "segment": "closing",
+    "start": 34.487,
+    "end": 34.681,
+    "punch": true,
+    "syllables": [
+      "ti",
+      "ga"
+    ]
+  },
+  {
+    "word": "detik",
+    "segment": "closing",
+    "start": 34.681,
+    "end": 34.874,
+    "punch": true,
+    "syllables": [
+      "de",
+      "tik"
+    ]
+  },
+  {
+    "word": "saja",
+    "segment": "closing",
+    "start": 34.874,
+    "end": 35.381,
+    "punch": false,
+    "syllables": [
+      "sa",
+      "ja"
+    ]
+  },
+  {
+    "word": "Besok",
+    "segment": "closing",
+    "start": 35.381,
+    "end": 35.574,
+    "punch": false,
+    "syllables": [
+      "be",
+      "sok"
+    ]
+  },
+  {
+    "word": "pagi",
+    "segment": "closing",
+    "start": 35.574,
+    "end": 35.875,
+    "punch": false,
+    "syllables": [
+      "pa",
+      "gi"
+    ]
+  },
+  {
+    "word": "coba",
+    "segment": "closing",
+    "start": 35.875,
+    "end": 36.068,
+    "punch": false,
+    "syllables": [
+      "co",
+      "ba"
+    ]
+  },
+  {
+    "word": "hitung",
+    "segment": "closing",
+    "start": 36.068,
+    "end": 36.262,
+    "punch": false,
+    "syllables": [
+      "hi",
+      "tung"
+    ]
+  },
+  {
+    "word": "sendiri",
+    "segment": "closing",
+    "start": 36.262,
+    "end": 36.659,
+    "punch": false,
+    "syllables": [
+      "sen",
+      "di",
+      "ri"
+    ]
+  },
+  {
+    "word": "satu",
+    "segment": "closing",
+    "start": 36.659,
+    "end": 36.96,
+    "punch": true,
+    "syllables": [
+      "sa",
+      "tu"
+    ]
+  },
+  {
+    "word": "dua",
+    "segment": "closing",
+    "start": 36.96,
+    "end": 37.261,
+    "punch": true,
+    "syllables": [
+      "du",
+      "a"
+    ]
+  },
+  {
+    "word": "tiga",
+    "segment": "closing",
+    "start": 37.261,
+    "end": 37.633,
+    "punch": true,
+    "syllables": [
+      "ti",
+      "ga"
+    ]
+  },
+  {
+    "word": "lalu",
+    "segment": "closing",
+    "start": 37.633,
+    "end": 37.826,
+    "punch": false,
+    "syllables": [
+      "la",
+      "lu"
+    ]
+  },
+  {
+    "word": "bangun",
+    "segment": "closing",
+    "start": 37.826,
+    "end": 38.333,
+    "punch": true,
+    "syllables": [
+      "ba",
+      "ngun"
+    ]
+  },
+  {
+    "word": "Pagi",
+    "segment": "closing",
+    "start": 38.333,
+    "end": 38.526,
+    "punch": false,
+    "syllables": [
+      "pa",
+      "gi"
+    ]
+  },
+  {
+    "word": "yang",
+    "segment": "closing",
+    "start": 38.526,
+    "end": 38.623,
+    "punch": false,
+    "syllables": [
+      "yang"
+    ]
+  },
+  {
+    "word": "tenang",
+    "segment": "closing",
+    "start": 38.623,
+    "end": 38.817,
+    "punch": true,
+    "syllables": [
+      "te",
+      "nang"
+    ]
+  },
+  {
+    "word": "dimulai",
+    "segment": "closing",
+    "start": 38.817,
+    "end": 39.107,
+    "punch": false,
+    "syllables": [
+      "di",
+      "mu",
+      "lai"
+    ]
+  },
+  {
+    "word": "dari",
+    "segment": "closing",
+    "start": 39.107,
+    "end": 39.3,
+    "punch": false,
+    "syllables": [
+      "da",
+      "ri"
+    ]
+  },
+  {
+    "word": "tiga",
+    "segment": "closing",
+    "start": 39.3,
+    "end": 39.493,
+    "punch": true,
+    "syllables": [
+      "ti",
+      "ga"
+    ]
+  },
+  {
+    "word": "detik",
+    "segment": "closing",
+    "start": 39.493,
+    "end": 40.0,
+    "punch": true,
+    "syllables": [
+      "de",
+      "tik"
+    ]
+  }
+]

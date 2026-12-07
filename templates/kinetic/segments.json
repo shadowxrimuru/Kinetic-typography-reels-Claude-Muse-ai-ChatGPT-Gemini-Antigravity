@@ -1,0 +1,68 @@
+[
+  {
+    "id": "hook",
+    "name": "Hook",
+    "startFrame": 0,
+    "endFrame": 102,
+    "startWord": 0,
+    "endWord": 13,
+    "layer": "dust",
+    "transition": "zoom",
+    "bpm": 116
+  },
+  {
+    "id": "setting",
+    "name": "Setting",
+    "startFrame": 102,
+    "endFrame": 370,
+    "startWord": 14,
+    "endWord": 46,
+    "layer": "silk",
+    "transition": "morph",
+    "bpm": 116
+  },
+  {
+    "id": "action",
+    "name": "Action",
+    "startFrame": 370,
+    "endFrame": 678,
+    "startWord": 47,
+    "endWord": 79,
+    "layer": "dust",
+    "transition": "split",
+    "bpm": 116
+  },
+  {
+    "id": "snap",
+    "name": "Snap",
+    "startFrame": 678,
+    "endFrame": 820,
+    "startWord": 80,
+    "endWord": 96,
+    "layer": "ring",
+    "transition": "zoom",
+    "bpm": 116
+  },
+  {
+    "id": "explanation",
+    "name": "Explanation",
+    "startFrame": 820,
+    "endFrame": 1034,
+    "startWord": 97,
+    "endWord": 122,
+    "layer": "silk",
+    "transition": "slide",
+    "bpm": 116
+  },
+  {
+    "id": "closing",
+    "name": "Closing",
+    "startFrame": 1034,
+    "endFrame": 1200,
+    "startWord": 123,
+    "endWord": 142,
+    "layer": "ring",
+    "transition": "morph",
+    "bpm": 116
+  }
+]
